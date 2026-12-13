@@ -6,7 +6,7 @@ Rise and Shine Appsのアプリ紹介およびポータルサイトのGitHub Pag
 
 - **[index.html](index.html)**: ポータル・アプリ一覧トップページ
 - **[mojimon-master.html](mojimon-master.html)**: 『モジモンマスター』紹介ページ（iOSアプリ）
-- **[tap-series.html](tap-series.html)**: 『タップシリーズ』紹介ページ（Androidアプリ：ひらがなタップ、漢字アタック、Word Rush）
+- **[tap-series.html](tap-series.html)**: 『タップシリーズ』紹介ページ（Android・iOSアプリ：ひらがなタップ、漢字アタック、Word Rush）
 - **[support.html](support.html)**: モジモンマスター サポート・FAQページ
 - **[privacy.html](privacy.html)**: プライバシーポリシー案内ページ（外部ポリシーへリダイレクト）
 - **[style.css](style.css)**: サイト全体の共通スタイルシート
